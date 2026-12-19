@@ -26,8 +26,3 @@
 | 21 | [Deep Learning based Vision(딥러닝 기반 비전) 3 - Fast R-CNN](21_Deep_Learning_based_Vision_3/21_Deep_Learning_based_Vision_%EC%A0%95%EB%A6%AC.md) |
 | 22 | [Deep Learning based Vision(딥러닝 기반 비전) 4 - Fast R-CNN 학습과 FCN](22_Deep_Learning_based_Vision_4/22_Deep_Learning_based_Vision_%EC%A0%95%EB%A6%AC.md) |
 | 23 | [Deep Learning based Vision(딥러닝 기반 비전) 5 - YOLO](23_Deep_Learning_based_Vision_5/23_Deep_Learning_based_Vision_%EC%A0%95%EB%A6%AC.md) |
-
-## 폴더 구성
-
-- 강의마다 폴더가 하나씩 있고, 폴더 안에 정리 노트(`.md`)와 그 노트에서 쓰는 그림 폴더가 함께 들어 있습니다.
-- 수식은 GitHub의 수식 표기(인라인 `` $`...`$ ``, 블록 ` ```math `)로 작성되어 GitHub에서 바로 렌더링됩니다.
